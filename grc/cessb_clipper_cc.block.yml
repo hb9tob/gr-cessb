@@ -19,7 +19,7 @@ outputs:
     dtype: complex
 
 templates:
-    imports: import cessb
+    imports: from gnuradio import cessb
     make: cessb.clipper_cc(${clip})
 
 file_format: 1

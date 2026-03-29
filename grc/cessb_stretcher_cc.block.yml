@@ -13,7 +13,7 @@ outputs:
     dtype: complex
 
 templates:
-    imports: import cessb
+    imports: from gnuradio import cessb
     make: cessb.stretcher_cc()
 
 file_format: 1

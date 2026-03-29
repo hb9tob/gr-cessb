@@ -45,6 +45,8 @@ namespace gr {
               gr::io_signature::make(1, 1, sizeof(gr_complex)),
               gr::io_signature::make(1, 1, sizeof(gr_complex)))
     {
+      const int alignment_multiple = volk_get_alignment() / sizeof(float);
+      set_alignment(std::max(1, alignment_multiple));
       d_env[0] = 0.0;
       d_env[1] = 0.0;
       for (int i = 0; i < CHUNK_SIZE; i++)

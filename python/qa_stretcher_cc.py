@@ -7,15 +7,7 @@
 #
 
 from gnuradio import gr, gr_unittest
-# from gnuradio import blocks
-try:
-    from cessb import stretcher_cc
-except ImportError:
-    import os
-    import sys
-    dirname, filename = os.path.split(os.path.abspath(__file__))
-    sys.path.append(os.path.join(dirname, "bindings"))
-    from cessb import stretcher_cc
+from gnuradio import cessb
 
 class qa_stretcher_cc(gr_unittest.TestCase):
 
@@ -26,8 +18,7 @@ class qa_stretcher_cc(gr_unittest.TestCase):
         self.tb = None
 
     def test_instance(self):
-        # FIXME: Test will fail until you pass sensible arguments to the constructor
-        instance = stretcher_cc()
+        instance = cessb.stretcher_cc()
 
     def test_001_descriptive_test_name(self):
         # set up fg

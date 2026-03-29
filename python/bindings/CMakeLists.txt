@@ -37,4 +37,4 @@ GR_PYBIND_MAKE_OOT(cessb
    gr::cessb
    "${cessb_python_files}")
 
-install(TARGETS cessb_python DESTINATION ${GR_PYTHON_DIR}/cessb COMPONENT pythonapi)
+install(TARGETS cessb_python DESTINATION ${GR_PYTHON_DIR}/gnuradio/cessb COMPONENT pythonapi)
